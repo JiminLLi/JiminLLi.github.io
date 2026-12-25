@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimin Li</title>
+<meta name="description" content="Jimin Li, DAMTP, University of Cambridge: research and publications.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}]})"></script>
+<style>
+:root {
+  --bg: #ffffff; --fg: #111111; --muted: #555b61; --rule: #d9d9d9;
+  --accent: #1a3a8a; --box: #e9ecef;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121315; --fg: #ececec; --muted: #a3a8ae; --rule: #33363a;
+    --accent: #8fb0ff; --box: #24272b;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+header { border-bottom: 2px solid var(--fg); padding: 28px 0 12px; }
+header .wrap { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+header h1 { margin: 0; font-size: 34px; letter-spacing: -0.5px; }
+
+main.wrap { padding-top: 28px; padding-bottom: 60px; }
+
+/* Intro */
+.intro { display: grid; grid-template-columns: 130px 1fr; gap: 28px; align-items: start; }
+.portrait { aspect-ratio: 1; border-radius: 50%; overflow: hidden; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.intro p { margin: 0 0 14px; }
+.intro p:last-child { margin-bottom: 0; }
+header nav a { font-size: 15px; font-weight: 600; margin-left: 20px; }
+.contact { font-size: 15px; }
+
+h2 { font-size: 24px; letter-spacing: -0.3px; margin: 44px 0 14px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); scroll-margin-top: 16px; }
+
+/* Research directions */
+.lead { margin: 0 0 24px; }
+main { counter-reset: dir; }
+.direction { margin: 0 0 36px; }
+
+/* Small figures under each direction */
+.thumbs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 14px 0 4px; }
+.thumbs figure { margin: 0; }
+.thumbs .fig { position: relative; aspect-ratio: 3 / 2; border: 1px solid var(--rule); }
+.thumbs img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 8px; object-fit: contain; background: #fff; cursor: zoom-in; }
+
+/* Enlarged figure */
+dialog.lightbox { border: 0; padding: 0; background: transparent; max-width: 92vw; max-height: 92vh; }
+dialog.lightbox::backdrop { background: rgba(0, 0, 0, .75); }
+dialog.lightbox img { max-width: 92vw; max-height: 90vh; display: block; background: #fff; padding: 16px; }
+.direction h3 { font-size: 19px; margin: 0 0 6px; counter-increment: dir; }
+.direction h3::before { content: counter(dir) "."; color: var(--muted); font-weight: 400; margin-right: 8px; }
+.direction { counter-reset: sub; }
+h4.sub { font-size: 16px; margin: 0 0 6px; counter-increment: sub; }
+h4.sub::before { content: "(" counter(sub, lower-alpha) ")"; color: var(--muted); font-weight: 400; margin-right: 8px; font-style: normal; }
+.thumbs + h4.sub { margin-top: 18px; }
+h4.sub.todo { font-weight: 400; font-style: italic; color: var(--muted); }
+.direction p { margin: 0 0 6px; }
+ol.pubs li:target { background: var(--box); outline: 6px solid var(--box); }
+
+/* Publications */
+ol.pubs { margin: 0; padding-left: 2.6em; font-size: 15px; }
+ol.pubs li { margin: 0 0 12px; }
+.pubs span { display: block; }
+.pubs .a { color: var(--muted); }
+.pubs .a b { color: var(--fg); }
+
+footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; padding: 16px 0 28px; }
+
+@media (max-width: 760px) {
+  header h1 { font-size: 26px; }
+  header nav a { margin: 0 16px 0 0; }
+  .thumbs { gap: 8px; }
+  .intro { grid-template-columns: 110px 1fr; gap: 20px; }
+}
+@media (max-width: 420px) {
+  .thumbs { grid-template-columns: 1fr; gap: 12px; }
+  .intro { grid-template-columns: 76px 1fr; gap: 14px; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Jimin Li</h1>
+  <nav><a href="https://scholar.google.com/citations?user=jeOlXfMAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.linkedin.com/in/jimin-li-130a54431/">LinkedIn</a></nav>
+</div></header>
+
+<main class="wrap">
+    <section class="intro">
+      <div class="portrait"><img src="photo.png" alt="Portrait of Jimin Li"></div>
+      <div>
+        <p>I'm a PhD student in Applied Mathematics at the Department of Applied Mathematics and Theoretical Physics (DAMTP), University of Cambridge. I'm supervised by Frank Verstraete in the Centre for Quantum Information and Foundations (CQIF) research group. Please feel free to get in touch.</p>
+        <p class="contact">Email: jl939[at]cam.ac.uk</p>
+      </div>
+    </section>
+
+    <h2 id="research">Research</h2>
+    <p class="lead">My research lies at the intersection of quantum information and many-body systems. I'm interested in exploring their mathematical structure and how to simulate them efficiently.</p>
+
+    <div class="direction">
+      <div>
+      <h3>Tensor Networks and Strongly Correlated Systems</h3>
+      <h4 class="sub">Matrix Product Structure of Out-of-Equilibrium Systems</h4>
+      <p>Matrix product structure gives an efficient description of strong correlations in one-dimensional systems. For example, matrix product operators can act as duality transformations for Markov processes.</p>
+      </div>
+      <div class="thumbs">
+        <figure><div class="fig"><img src="figs/paper8-fig1.png" alt="Diagram of the local relations satisfied by the matrix product operators"></div></figure>
+        <figure><div class="fig"><img src="figs/stochastic-circuits-fig1.png" alt="Diagram of the exchange relations between circuit gates and matrix product operators"></div></figure>
+      </div>
+      <h4 class="sub todo">To be updated</h4>
+    </div>
+
+    <div class="direction">
+      <div>
+      <h3>Probabilistic Methods for Quantum Information Science</h3>
+      <h4 class="sub">Bayesian Methods for Monitored Quantum Dynamics</h4>
+      <p>I am interested in turning Bayesian methods from classical probability theory into practical tools for quantum information science, such as controlling monitored quantum dynamics.</p>
+      </div>
+      <div class="thumbs">
+        <figure><div class="fig"><img src="figs/paper5-fig2.png" alt="Flowchart mapping rare trajectories of one circuit to typical trajectories of another through a Doob transform"></div></figure>
+        <figure><div class="fig"><img src="figs/paper7-fig2.png" alt="Tensor network representation of the quantum Doob channel"></div></figure>
+      </div>
+    </div>
+
+    <div class="direction">
+      <div>
+      <h3>Collective Phenomena in Non-Unitary Systems</h3>
+      <h4 class="sub">Open Quantum Systems</h4>
+      <p>Quantum systems lose their unitarity due to external noise. I am interested in finding novel phenomena in noisy qubits.</p>
+      </div>
+      <div class="thumbs">
+        <figure><div class="fig"><img src="figs/paper6-fig1.png" alt="Wave packet scattering off a quantum emitter coupled to a non-Hermitian bath"></div></figure>
+        <figure><div class="fig"><img src="figs/paper4-fig1.png" alt="Spectra of random local Liouvillians as the unitary dynamics gets stronger"></div></figure>
+      </div>
+    </div>
+
+    <h2 id="notes">Notes</h2>
+    <p>To be updated.</p>
+
+    <h2 id="publications">Publications</h2>
+    <ol class="pubs" reversed start="10">
+      <li id="p10"><span>Matrix product operator intertwiners for stochastic circuits</span><span class="a"><b>J. Li</b>, F. Verstraete</span><a href="https://arxiv.org/abs/2612.41359">arXiv:2612.41359</a></li>
+      <li id="p9"><span>Optimal controlled quantum instrument for monitored many-body dynamics</span><span class="a"><b>J. Li</b></span><a href="https://arxiv.org/abs/2611.33472">arXiv:2611.33472</a></li>
+      <li id="p8"><span>Intertwining Markov processes via matrix product operators</span><span class="a">R. Frassek, J. de Gier, <b>J. Li</b>, F. Verstraete (Alphabetical Order)</span><a href="https://arxiv.org/abs/2603.09928">arXiv:2603.09928</a></li>
+      <li id="p7"><span>Exact large deviations and emergent long-range correlations in sequential quantum East circuits</span><span class="a"><b>J. Li</b>, B. Bertini, J. P. Garrahan, R. L. Jack</span><a href="https://doi.org/10.1103/72kx-56lt">Phys. Rev. B 113, L100305 (2026)</a></li>
+      <li id="p6"><span>Scattering states in one-dimensional non-Hermitian baths</span><span class="a"><b>J. Li</b>, Y. E. Zhang, F. Nori, Z. Gong</span><a href="https://doi.org/10.1103/gzpw-4c74">Phys. Rev. A 112, 053707 (2025)</a></li>
+      <li id="p5"><span>Efficient post-selection in light cone correlations of monitored quantum circuits</span><span class="a"><b>J. Li</b>, R. L. Jack, B. Bertini, J. P. Garrahan</span><a href="https://doi.org/10.1103/PhysRevB.111.024309">Phys. Rev. B 111, 024309 (2025)</a></li>
+      <li id="p4"><span>Fate of dissipative hierarchy of timescales in the presence of unitary dynamics</span><span class="a">N. D. Hartmann, <b>J. Li</b>, D. J. Luitz</span><a href="https://doi.org/10.1103/PhysRevB.109.054203">Phys. Rev. B 109, 054203 (2024)</a></li>
+      <li id="p3"><span>Alternating quantum-emitter chains: Exceptional-point phase transition, edge state, and quantum walks</span><span class="a"><b>J. Li</b>, Z. Gong</span><a href="https://doi.org/10.1103/PhysRevA.109.023718">Phys. Rev. A 109, 023718 (2024)</a></li>
+      <li id="p2"><span>Random matrix theory for quantum and classical metastability in local Liouvillians</span><span class="a"><b>J. Li</b>, D. C. Rose, J. P. Garrahan, D. J. Luitz</span><a href="https://doi.org/10.1103/PhysRevB.105.L180201">Phys. Rev. B 105, L180201 (2022)</a></li>
+      <li id="p1"><span>Non-Hermitian topology in molecules: Prediction of fractional quantum number</span><span class="a"><b>J. Li</b></span><a href="https://arxiv.org/abs/2010.01445">arXiv:2010.01445</a></li>
+    </ol>
+</main>
+
+<dialog class="lightbox" id="lightbox"><img alt=""></dialog>
+
+<footer><div class="wrap">Last updated December 2026</div></footer>
+<script>
+// Click a figure to see it larger; click anywhere or press Esc to close.
+const box = document.getElementById('lightbox');
+document.querySelectorAll('.thumbs img').forEach(img => img.addEventListener('click', () => {
+  box.querySelector('img').src = img.src;
+  box.querySelector('img').alt = img.alt;
+  box.showModal();
+}));
+box.addEventListener('click', () => box.close());
+</script>
+</body>
+</html>
