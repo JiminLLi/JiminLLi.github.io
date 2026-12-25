@@ -91,6 +91,11 @@ footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px
   .thumbs { grid-template-columns: 1fr; gap: 12px; }
   .intro { grid-template-columns: 76px 1fr; gap: 14px; }
 }
+/* Thin frame around the page (wide screens only) */
+@media (min-width: 960px) {
+  body { max-width: 900px; margin: 36px auto; border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); }
+  .wrap { padding-left: 60px; padding-right: 60px; }
+}
 </style>
 </head>
 <body>
